@@ -1,0 +1,413 @@
+body {
+    margin: 0;
+    height: 100vh;
+}
+
+.startScreen {
+    background-image: url("../img/firstScreen.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.closeUpScreen {
+    background-image: url("../img/CloseUp.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.bilde {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.start {
+    text-align: center;
+}
+
+.fullscreen {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.start h1 {
+    color: white;
+    font-size: 80px;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+}
+
+
+.startButton {
+    border: none;
+    display: inline-block;
+    background: linear-gradient(120deg, #3b5bff, #212970);
+    padding: 15px 70px;
+    border-radius: 30px;
+    font-size: 30px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    transform: scale(1);
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+.startButton:hover {
+    transform: scale(1.1);
+}
+
+
+.textBox {
+    border: 1px solid white;
+    width: fit-content;
+    padding: 10px;    
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(25px);
+    height: fit-content;
+    margin-top: 300px;
+    margin-bottom: 50px;
+}
+
+span {
+    font-weight: bold;
+}
+
+.textBox p {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.next {
+    text-decoration: none;
+    color: white;
+    border: 0.5px solid rgb(255, 255, 255);
+    padding: 15px 50px 15px 50px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #3b5bff, #212970);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    transition: 0.4s;
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+}
+
+.next:hover {
+    transform: scale(1.1);
+}
+
+.benkScreen {
+    position: relative;
+    height: 100vh;
+    background-image: url("../img/BenkSkole.png");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.textBobble {
+    position: relative;
+    width: fit-content;
+}
+
+.textBobble img {
+    max-height: 80vh;
+    width: auto;
+    display: none; 
+}
+
+#img1 {
+    display: block; 
+    position: absolute;
+    left: 100px;
+    top: 50px;
+}
+
+#img2 {
+    position: absolute;
+    left: 700px;
+    top: 100px;
+}
+
+
+.hidden {
+    display: none;
+}
+
+.fadeOut {
+    opacity: 0;
+}
+
+.chooseTextHidden {
+    display: none;
+}
+
+#chooseText {
+    border: 1px solid rgb(208, 194, 194);
+    background-color: rgb(208, 194, 194);
+    color: rgb(34, 32, 32);
+    width: fit-content;
+    padding: 20px;
+    position: absolute;
+    top: 50px;
+    left: 100px;
+    font-size: 20px;
+    font-weight:700;
+    border-radius: 10px;
+}
+
+.options a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    border: 1px solid white;
+    padding: 10px;
+    background-color: white;
+    border-radius: 30px;
+    transition: 0.2s;
+}
+
+.options {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+}
+
+.options a:hover {
+    transform: scale(1.1);
+}
+
+.KimAnswer {
+    height: 70%;
+    position: relative;
+    left: 440px;
+    top: 70px;
+}
+
+.LastNightBody {
+    background-image: url(../img/ØvePrøve.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    background-position: center;
+}
+
+.LastNightText img {
+    height: 500px;
+    position: relative;
+    top: 280px;
+    left: 100px;
+}
+
+.HangOut img {
+    height: 700px;
+    position: relative;
+    top: 100px;
+    left: 400px;
+}
+
+.hidden {
+    display: none;
+}
+
+.partySaturday img {
+    height: 600px;
+    position: relative;
+    top: 300px;
+}
+
+.party {
+    background-image: url(../img/PartyBakgrunn.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.partygirl img {
+    height: 700px;
+    position: relative;
+    left: 100px;
+}
+
+.partyValg {
+    background-image: url(../img/BaidaBakgrunn.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.baida img {
+    height: 500px;
+    position: relative;
+    top: 140px;
+    left: 730px;
+}
+
+.ehhm img {
+    height: 300px;
+    position: relative;
+    left: 450px;
+    bottom: 250px;
+}
+
+.BaidaValg {
+    border: 1px solid rgb(208, 194, 194);
+    background-color: rgb(208, 194, 194);
+    color: rgb(34, 32, 32);
+    width: fit-content;
+    padding: 20px 80px 20px 80px;
+    position: relative;
+    top: -200px;
+    left: 550px;
+    font-size: 20px;
+    font-weight:700;
+    border-radius: 10px;
+}
+
+.BaidaValg p {
+    font-size: 25px;
+}
+
+
+.sint {
+    background-image: url(../img/sintParty.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.WTF {
+    position: relative;
+    top: 100px;
+    left: 600px;
+}
+
+.GåVekkParty {
+    background-image: url(../img/HerOverHimBackground.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.Basement {
+    background-image: url(../img/BasementKimSnakker.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.home {
+    background-image: url(../img/smokeAtHomeBackground.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;    
+}
+
+.succsesParty {
+    background-image: url(../img/SuccsesBackground.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;    
+}
+
+.LooseFriends {
+    background-image: url(../img/LoseFriends.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;    
+}
+
+.smoke img {
+    height: 600px;
+    position: relative;
+    top: 200px;
+    left: 200px;
+}
+
+.BuyDrug {
+    background-image: url(../img/YouWannaBuySomeBackground.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;    
+}
+
+.buyDrug img {
+    height: 600px;
+    position: relative;
+    left: 450px;
+    top: 160px;
+}
+
+.no {
+    background-image: url(../img/BasementKimSnakker.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.OfcNot img {
+    height: 700px;
+    position: relative;
+    top: 150px;
+    left: 150px;
+}
+
+.BuyDrugBasement {
+    border: 1px solid rgb(208, 194, 194);
+    background-color: rgb(208, 194, 194);
+    color: rgb(34, 32, 32);
+    width: fit-content;
+    padding: 20px;
+    position: absolute;
+    top: 50px;
+    left: 100px;
+    font-size: 20px;
+    font-weight:700;
+    border-radius: 10px;
+}
+
+.yes {
+    background-image: url(../img/BasementKimSnakker.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.yesDrug img {
+    height: 700px;
+    position: relative;
+    top: 150px;
+    left: 100px;
+}
+
+.CantStopp img {
+    height: 700px;
+    position: relative;
+    top: 200px;
+    left: 500px;
+}
+
+.DrugAbuse {
+  margin: 0;
+  height: 100vh;
+  background: url("../img/SuccesDrugAbuse.png") no-repeat center center;
+  background-size: contain;
+  background-color: black;
+}
